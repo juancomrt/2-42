@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2:42 AM</title>
+    <meta
+      name="description"
+      content="Una crónica sobre el sexting."
+    >
+    <link rel="stylesheet" href="./styles.css?v=5">
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <audio id="audio" preload="metadata" src="./CRONICA GRAFICA.mp3"></audio>
+
+    <aside class="timeline" aria-label="Navegación por secciones">
+      <a href="#inicio" data-section-link="Inicio" aria-label="Ir al inicio"><span>Inicio</span></a>
+      <a href="#conversacion" data-section-link="Conversacion" aria-label="Ir a conversación"><span>Conversación</span></a>
+      <a href="#tension" data-section-link="Tension" aria-label="Ir a tensión"><span>Tensión</span></a>
+      <a href="#intensidad" data-section-link="Intensidad" aria-label="Ir a intensidad"><span>Intensidad</span></a>
+      <a href="#climax" data-section-link="Climax" aria-label="Ir a clímax"><span>Clímax</span></a>
+      <a href="#cierre" data-section-link="Cierre" aria-label="Ir al cierre"><span>Cierre</span></a>
+    </aside>
+
+    <aside id="editorialPopup" class="editorial-popup" aria-live="polite" aria-hidden="true"></aside>
+
+    <main>
+      <section class="hero" id="inicio" data-section="Inicio">
+        <p class="kicker">crónica auditiva</p>
+        <h1>2:42 AM</h1>
+        <p class="subtitle">
+          Una crónica sobre el sexting.
+        </p>
+
+        <div class="player hero-player" aria-label="Reproductor principal">
+          <button class="play-button" type="button" aria-label="Reproducir audio">
+            <span class="play-icon"></span>
+          </button>
+          <div class="player-main">
+            <div class="time-row">
+              <span id="currentTime">0:00</span>
+              <span id="duration">0:00</span>
+            </div>
+            <input
+              id="progress"
+              class="progress"
+              type="range"
+              min="0"
+              max="1000"
+              value="0"
+              step="1"
+              aria-label="Progreso del audio"
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="transcript-shell" aria-label="Transcripción sincronizada">
+        <div id="transcript" class="transcript"></div>
+      </section>
+
+      <section class="ending" id="cierre" data-section="Cierre">
+        <a
+          class="return-button"
+          href="https://www.figma.com/proto/qIVqazytMfhSxahfqBe0vy/SEXPL%C3%8DCITO?node-id=10-6&p=f&t=AgLIXwX1v19SmFid-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A47"
+        >
+          Regresar a la revista
+        </a>
+      </section>
+    </main>
+
+    <footer class="mobile-player" aria-label="Reproductor fijo">
+      <button class="play-button compact" type="button" aria-label="Reproducir audio">
+        <span class="play-icon"></span>
+      </button>
+      <div class="player-main">
+        <div class="time-row">
+          <span id="mobileCurrentTime">0:00</span>
+          <span id="mobileDuration">0:00</span>
+        </div>
+        <input
+          id="mobileProgress"
+          class="progress"
+          type="range"
+          min="0"
+          max="1000"
+          value="0"
+          step="1"
+          aria-label="Progreso del audio en móvil"
+        >
+      </div>
+    </footer>
+
+    <script src="./script.js?v=5"></script>
+  </body>
+</html>
